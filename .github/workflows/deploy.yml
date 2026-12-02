@@ -76,7 +76,7 @@ jobs:
           host: ${{ secrets.EC2_HOST }}
           username: ${{ secrets.EC2_USER }}
           key: ${{ secrets.EC2_PRIVATE_KEY }}
-          fingerprint: SHA256:moh6sEjZxNR5zQq0b1rpenLg3YuqR/u8UKws5qGwP9o
+          fingerprint: SHA256:ZrWxQ3IslKgCbyu9lrRaq80kKy76ExYwX96CF9WnnMY
           script: |
             cd /home/ubuntu
             sudo docker compose pull app
